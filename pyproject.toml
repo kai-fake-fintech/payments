@@ -1,0 +1,13 @@
+[project]
+name = "payments"
+version = "1.4.0"
+description = "Charges customers' cards for their orders (fake, for the Kai demo)."
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=9"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
